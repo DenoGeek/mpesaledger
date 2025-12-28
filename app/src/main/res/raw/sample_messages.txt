@@ -1,0 +1,47 @@
+# Sample M-Pesa SMS Messages for Testing
+# These are example messages covering different transaction types
+
+# 1. Money Received
+MPESA You have received Ksh500.00 from JOHN DOE 254712345678 on 15/12/23 at 10:30 AM New M-PESA balance is Ksh1,500.00
+
+# 2. Money Sent
+MPESA Confirmed. You sent Ksh1,000.00 to JANE SMITH 254798765432 on 16/12/23 at 2:15 PM New M-PESA balance is Ksh500.00. Transaction cost, Ksh0.00
+
+# 3. Paybill Payment
+MPESA Confirmed. You paid Ksh2,500.00 to PAYBILL 123456 Account 789 on 17/12/23 at 9:00 AM New M-PESA balance is Ksh3,000.00. Transaction cost, Ksh0.00
+
+# 4. Buy Goods Payment
+MPESA Confirmed. You paid Ksh350.00 to BUY GOODS 987654 SUPERMARKET on 18/12/23 at 11:45 AM New M-PESA balance is Ksh2,650.00. Transaction cost, Ksh0.00
+
+# 5. Withdrawal from Agent
+MPESA You have withdrawn Ksh1,000.00 from Agent 123456 on 19/12/23 at 3:30 PM New M-PESA balance is Ksh1,650.00. Transaction cost, Ksh27.00
+
+# 6. Withdrawal from ATM
+MPESA You have withdrawn Ksh2,000.00 from ATM 789012 on 20/12/23 at 4:20 PM New M-PESA balance is Ksh3,650.00. Transaction cost, Ksh27.00
+
+# 7. Transaction Reversal
+MPESA Transaction reversed. Ksh500.00 has been credited to your account on 21/12/23 at 5:00 PM New M-PESA balance is Ksh4,150.00
+
+# 8. Fee Deduction
+MPESA A fee of Ksh27.00 has been deducted from your account on 22/12/23 at 6:00 PM New M-PESA balance is Ksh4,123.00
+
+# 9. Balance Inquiry
+MPESA Your M-PESA balance is Ksh4,123.00 on 23/12/23 at 7:00 PM
+
+# 10. Money Received (without name)
+MPESA You have received Ksh750.00 from 254711122233 on 24/12/23 at 8:15 AM New M-PESA balance is Ksh4,873.00
+
+# 11. Money Sent (without name)
+MPESA Confirmed. You sent Ksh200.00 to 254799988877 on 25/12/23 at 9:30 AM New M-PESA balance is Ksh4,673.00. Transaction cost, Ksh0.00
+
+# 12. Large Amount Received
+MPESA You have received Ksh50,000.00 from COMPANY LTD 254700000000 on 26/12/23 at 10:00 AM New M-PESA balance is Ksh54,673.00
+
+# 13. Paybill with Account Name
+MPESA Confirmed. You paid Ksh1,200.00 to PAYBILL 555555 Account ELECTRICITY BILL on 27/12/23 at 2:00 PM New M-PESA balance is Ksh53,473.00. Transaction cost, Ksh0.00
+
+# 14. Buy Goods with Merchant Name
+MPESA Confirmed. You paid Ksh450.00 to BUY GOODS 111222 GAS STATION on 28/12/23 at 3:45 PM New M-PESA balance is Ksh53,023.00. Transaction cost, Ksh0.00
+
+# 15. Small Amount Received
+MPESA You have received Ksh10.50 from TEST USER 254712345678 on 29/12/23 at 4:00 PM New M-PESA balance is Ksh53,033.50
